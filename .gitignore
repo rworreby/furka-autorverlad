@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated output
+dashboard.png
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Claude Code session state
+.claude/
